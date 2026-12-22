@@ -21,7 +21,7 @@ To verify the download, run `Get-FileHash .\VideoGrid.exe -Algorithm SHA256` in 
 
 ## Switch languages
 
-Starting with 1.0.2, click **EN** in the top toolbar for English or **RU** for Russian. Wait for the current operation to finish and queue any edits you want to keep. Confirm the restart. VideoGrid remembers your choice, queue and settings. Markers outside the queue are cleared on restart.
+Click **EN** in the top toolbar for English or **RU** for Russian. Starting with 1.0.4, the interface switches immediately in the same window. Your selection and markers stay in place, active edits continue, and VideoGrid remembers your language.
 
 ## Trim a video
 
