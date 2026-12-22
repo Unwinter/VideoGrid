@@ -25,7 +25,7 @@ Starting with 1.0.2, click **EN** in the top toolbar for English or **RU** for R
 
 ## Trim a video
 
-1. Pick a grid from 3 × 3 to 7 × 8. The default is 3 × 4.
+1. Pick a grid from 3 × 3 to 7 × 8. The default grid is 4 × 4 unless you have saved another size. On startup, the largest files appear first.
 2. Hover over a frame. Click an arrow to mark a cut up to the nearest marker or the edge of the video. Click the center to add or remove a marker.
 3. Fine-tune the position with the wheel or the ±1, ±5 and ±10 second buttons. Red lines show what will be removed. Check the remaining duration.
 4. Click **Cut marked sections**. Open **Queue** to review results, pause processing or remove a job.
