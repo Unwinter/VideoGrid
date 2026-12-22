@@ -1,3 +1,5 @@
+**Русский** · [English](README.en.md)
+
 ![VideoGrid — просмотр и монтаж видео по кадрам](assets/banner.png)
 
 [![Скачать VideoGrid.exe](https://img.shields.io/badge/Скачать-VideoGrid.exe-1674d1?style=for-the-badge)](https://github.com/Unwinter/VideoGrid/releases/latest/download/VideoGrid.exe)
@@ -16,6 +18,10 @@ VideoGrid помогает быстро просмотреть папку с р�
 3. Откройте программу и выберите папку или вставьте её путь в адресную строку.
 
 Чтобы проверить загрузку, выполните в PowerShell команду `Get-FileHash .\VideoGrid.exe -Algorithm SHA256` и сравните результат с [SHA256SUMS.txt](https://github.com/Unwinter/VideoGrid/releases/latest/download/SHA256SUMS.txt).
+
+## Язык интерфейса
+
+Начиная с версии 1.0.2 нажмите **EN** на верхней панели для перехода на английский или **RU** для возврата на русский. Программа запомнит язык и перезапустится после подтверждения. Сначала дождитесь окончания текущей операции и добавьте нужные метки в очередь. Метки вне очереди при перезапуске сбрасываются.
 
 ## Как обновить VideoGrid
 
