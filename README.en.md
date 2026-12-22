@@ -32,11 +32,19 @@ Click **EN** in the top toolbar for English or **RU** for Russian. Starting with
 
 | Mode | How it works |
 | --- | --- |
-| Smart Rendering | Copies compatible sections and re-encodes only the joins when possible. |
+| Smart Rendering 2.0 | Copies compatible sections and re-encodes only the joins when possible. |
 | Fast | Cuts at keyframes. The actual boundary may move. |
 | Exact | Re-encodes the remaining video. This takes longer and can change file size and quality. |
 
 Support depends on the container, codec, timestamps and extra tracks. For WMV, Smart can fall back to a suitable keyframe. For AVI, trimming the start is available for MPEG-4 Part 2 with MP3 audio or no audio. **These keyframe adjustments happen without confirmation** and can shorten or extend a cut. Check the job result for changes.
+
+## Smart Rendering 2.0
+
+For compatible H.264 and HEVC files in MP4, MOV, M4V and MKV containers, VideoGrid verifies frame counts, video timestamps and audio packets. It also checks audio decoding at the start, near cuts and at the end. Verification reads the finished file again, which can add time on slow drives or large files.
+
+If verification fails, VideoGrid can retry twice with the same markers. It first rebuilds decode timestamps. It can then expand the re-encoded region around joins when suitable keyframes are available. The stage indicator shows the retry number. If Smart fails, the original stays intact. Switching to a full re-encode in Exact mode requires confirmation.
+
+AV1, WMV and AVI use separate editing paths. Sync checks use the source timestamps and cannot repair pre-existing lip-sync issues.
 
 ## Shortcuts
 
