@@ -38,6 +38,8 @@ Click **EN** in the top toolbar for English or **RU** for Russian. Starting with
 
 Support depends on the container, codec, timestamps and extra tracks. For WMV, Smart can fall back to a suitable keyframe. For AVI, trimming the start is available for MPEG-4 Part 2 with MP3 audio or no audio. **These keyframe adjustments happen without confirmation** and can shorten or extend a cut. Check the job result for changes.
 
+When joining multiple WMV sections with a single supported mono or stereo WMA Pro track, VideoGrid copies the video and converts audio to WMA 2. Audio quality and file size may change. A single continuous section keeps WMA Pro audio.
+
 ## Smart Rendering 2.0
 
 For compatible H.264 and HEVC files in MP4, MOV, M4V and MKV containers, VideoGrid verifies frame counts, video timestamps and audio packets. It also checks audio decoding at the start, near cuts and at the end. Verification reads the finished file again, which can add time on slow drives or large files.
