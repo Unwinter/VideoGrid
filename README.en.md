@@ -36,7 +36,11 @@ Click **EN** in the top toolbar for English or **RU** for Russian. Starting with
 | Fast | Cuts at keyframes. The actual boundary may move. |
 | Exact | Re-encodes the remaining video. This takes longer and can change file size and quality. |
 
-Support depends on the container, codec, timestamps and extra tracks. For WMV, Smart can fall back to a suitable keyframe. For AVI, trimming the start is available for MPEG-4 Part 2 with MP3 audio or no audio. **These keyframe adjustments happen without confirmation** and can shorten or extend a cut. Check the job result for changes.
+### WMV and AVI
+
+Smart re-encodes only the regions around cuts for compatible WMV1 and WMV2 without B-frames and constant-rate MPEG-4 Part 2 AVI with MP3 or no audio. Support depends on headers, timestamps and keyframe placement. Incompatible AVI files are left untouched.
+
+When WMV3 or VC-1 lacks a keyframe at the requested position, Smart preserves the markers. With FFmpeg and compatible tracks, select **Allow Exact mode…** in the queue to re-encode all retained video in WMV2. Quality and file size may change. To accept a shift to keyframes, select **Fast** before marking cuts. Fast mode for AVI supports trimming the beginning.
 
 When joining multiple WMV sections with a single supported mono or stereo WMA Pro track, VideoGrid copies the video and converts audio to WMA 2. Audio quality and file size may change. A single continuous section keeps WMA Pro audio.
 
