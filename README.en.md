@@ -21,7 +21,7 @@ To verify the download, run `Get-FileHash .\VideoGrid.exe -Algorithm SHA256` in 
 
 ## Playback and file menu
 
-Press Enter in the video list or frame grid to open the video in your default player. Ctrl+Enter opens the containing folder in Explorer with the file selected. Right-click for both commands and Delete file. This menu command recycles only the targeted file, even in a multiple selection. The Delete key in the file list still recycles the entire selection.
+In the video list and frame grid, Enter and Open in default player play only the last selected video. Ctrl+Enter reveals it in Explorer. Delete in the context menu recycles all selected files and shows the count. Right-clicking an unselected file selects only that file.
 
 ## Pinned folders
 
