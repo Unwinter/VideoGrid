@@ -19,6 +19,10 @@ Select a video to see a grid of evenly spaced frames from the entire clip. Mark 
 
 To verify the download, run `Get-FileHash .\VideoGrid.exe -Algorithm SHA256` in PowerShell and compare the result with [SHA256SUMS.txt](https://github.com/Unwinter/VideoGrid/releases/latest/download/SHA256SUMS.txt).
 
+## Pinned folders
+
+Downloads is pinned by default. Open a folder and click ☆ Pin, or Ctrl-select several folders, right-click and choose Pin to top. Click a shortcut to open the folder. Delete on a shortcut only unpins it. Use the arrow beside FOLDERS to collapse the list. Shortcuts and the collapsed state persist across restarts.
+
 ## Switch languages
 
 Click **EN** in the top toolbar for English or **RU** for Russian. Starting with 1.0.4, the interface switches immediately in the same window. Your selection and markers stay in place, active edits continue, and VideoGrid remembers your language.
