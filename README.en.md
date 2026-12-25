@@ -19,6 +19,10 @@ Select a video to see a grid of evenly spaced frames from the entire clip. Mark 
 
 To verify the download, run `Get-FileHash .\VideoGrid.exe -Algorithm SHA256` in PowerShell and compare the result with [SHA256SUMS.txt](https://github.com/Unwinter/VideoGrid/releases/latest/download/SHA256SUMS.txt).
 
+## Playback and file menu
+
+Press Enter in the video list or frame grid to open the video in your default player. Ctrl+Enter opens the containing folder in Explorer with the file selected. Right-click for both commands and Delete file. This menu command recycles only the targeted file, even in a multiple selection. The Delete key in the file list still recycles the entire selection.
+
 ## Pinned folders
 
 Downloads is pinned by default. Open a folder and click ☆ Pin, or Ctrl-select several folders, right-click and choose Pin to top. Click a shortcut to open the folder. Delete on a shortcut only unpins it. Use the arrow beside FOLDERS to collapse the list. Shortcuts and the collapsed state persist across restarts.
